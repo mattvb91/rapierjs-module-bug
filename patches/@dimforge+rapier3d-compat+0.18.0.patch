@@ -1,0 +1,11 @@
+diff --git a/node_modules/@dimforge/rapier3d-compat/package.json b/node_modules/@dimforge/rapier3d-compat/package.json
+index 76a6cc6..b0a52d7 100644
+--- a/node_modules/@dimforge/rapier3d-compat/package.json
++++ b/node_modules/@dimforge/rapier3d-compat/package.json
+@@ -1,6 +1,5 @@
+ {
+   "name": "@dimforge/rapier3d-compat",
+-  "type": "module",
+   "collaborators": [
+     "Sébastien Crozet <developer@crozet.re>"
+   ],
